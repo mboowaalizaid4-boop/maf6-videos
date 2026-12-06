@@ -1,0 +1,212 @@
+﻿<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Faceless Short-Video System â€” done-for-you</title>
+<meta name="description" content="A faceless short-video engine that produces 20-30 finished, captioned vertical videos per day from your topic. No filming, no editor, no reposts.">
+<style>
+  :root {
+    --bg: #07090c; --panel: rgba(255,255,255,.035); --line: rgba(255,255,255,.09);
+    --text: #f4f7fa; --muted: #8b95a3; --accent: #38d39f;
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--text);
+         font: 16px/1.55 "Segoe UI", "Helvetica Neue", Arial, sans-serif; }
+  .wrap { max-width: 1080px; margin: 0 auto; padding: 0 24px; }
+
+  header { padding: 84px 0 28px; text-align: center; }
+  .kicker { color: var(--accent); letter-spacing: .32em; font-size: 12px; font-weight: 600; }
+  h1 { font-size: clamp(34px, 6vw, 58px); line-height: 1.08; margin: 18px 0 16px; letter-spacing: -.015em; }
+  h1 span { color: var(--accent); }
+  .sub { color: var(--muted); font-size: 19px; max-width: 640px; margin: 0 auto; }
+  .cta-row { margin-top: 30px; display:flex; gap:12px; justify-content:center; flex-wrap:wrap; }
+  .btn { display:inline-block; padding: 14px 26px; border-radius: 10px; font-weight: 700;
+         text-decoration: none; font-size: 16px; }
+  .btn-primary { background: var(--accent); color: #06110c; }
+  .btn-ghost { border: 1px solid var(--line); color: var(--text); }
+
+  section { padding: 42px 0 6px; }
+  h2 { font-size: 28px; margin: 0 0 8px; letter-spacing: -.01em; }
+  .lead { color: var(--muted); margin: 0 0 26px; max-width: 660px; }
+
+  .reel { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; }
+  @media (max-width: 820px) { .reel { grid-template-columns: 1fr; } }
+  .card { background: var(--panel); border: 1px solid var(--line); border-radius: 16px; padding: 14px; }
+  .card h3 { margin: 12px 4px 2px; font-size: 16px; }
+  .card p { margin: 0 4px 6px; color: var(--muted); font-size: 14px; }
+  video { width: 100%; border-radius: 10px; display: block; background: #000; aspect-ratio: 9/16; }
+
+  .grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; }
+  @media (max-width: 820px) { .grid { grid-template-columns: 1fr; } }
+  .price { background: var(--panel); border: 1px solid var(--line); border-radius: 16px; padding: 24px; }
+  .price.featured { border-color: rgba(56,211,159,.55); }
+  .price .amount { font-size: 40px; font-weight: 800; letter-spacing: -.02em; }
+  .price .per { color: var(--muted); font-size: 14px; }
+  .price ul { margin: 16px 0 0; padding-left: 18px; color: var(--muted); }
+  .price li { margin: 6px 0; }
+  .price li strong { color: var(--text); font-weight: 600; }
+  .tag { display:inline-block; font-size: 11px; letter-spacing: .18em; color: var(--accent);
+         border: 1px solid rgba(56,211,159,.4); border-radius: 999px; padding: 4px 10px; }
+
+  .faq { max-width: 760px; }
+  details { border-top: 1px solid var(--line); padding: 14px 0; }
+  summary { cursor: pointer; font-weight: 600; }
+  details p { color: var(--muted); margin: 8px 0 2px; }
+
+  footer { padding: 56px 0 60px; color: var(--muted); font-size: 14px; text-align: center; }
+  footer .note { max-width: 640px; margin: 14px auto 0; }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <header>
+    <div class="kicker">FACELESS VIDEO SYSTEM</div>
+    <h1>Your feed, filled daily.<br><span>Without filming anything.</span></h1>
+    <p class="sub">You give me a topic. I build an engine that produces 20&ndash;30 finished,
+       captioned vertical videos a day &mdash; script, voiceover, visuals and all &mdash;
+       from original material. No camera, no editor, no reposts that get your account throttled.</p>
+    <div class="cta-row">
+      <a class="btn btn-primary" href="#samples">Get 3 free samples</a>
+      <a class="btn btn-ghost" href="#pricing">See packages</a>
+    </div>
+  </header>
+
+  <section id="samples">
+    <h2>See the output</h2>
+    <p class="lead">Three finished examples in three different niches, made by the same
+       pipeline you'd get. Press play &mdash; captions, voiceover and visuals are all original.</p>
+    <div class="reel">
+      <div class="card">
+        <video controls preload="metadata" src="assets/ep1.mp4"></video>
+        <h3>Finance &mdash; "The slow leak"</h3>
+        <p>Numbers-first hook, animated chart, no stock footage.</p>
+      </div>
+      <div class="card">
+        <video controls preload="metadata" src="assets/ep2.mp4"></video>
+        <h3>Creator &mdash; "Where viewers leave"</h3>
+        <p>A retention argument, shown with a data visual instead of a talking head.</p>
+      </div>
+      <div class="card">
+        <video controls preload="metadata" src="assets/ep3.mp4"></video>
+        <h3>Business &mdash; "One page system"</h3>
+        <p>Framework content, diagrams animated against the narration.</p>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <h2>What you get</h2>
+    <p class="lead">One niche, one posting plan, and a working machine &mdash; not a one-off edit.</p>
+    <div class="grid">
+      <div class="price">
+        <div class="tag">STRATEGY</div>
+        <h3>Niche + channel plan</h3>
+        <ul>
+          <li><strong>Positioning</strong> and a hook bank for your niche</li>
+          <li><strong>Posting schedule</strong> matched to your platform</li>
+          <li>The <strong>three formats</strong> your audience actually finishes</li>
+        </ul>
+      </div>
+      <div class="price">
+        <div class="tag">PRODUCTION</div>
+        <h3>30 days of finished video</h3>
+        <ul>
+          <li><strong>Script</strong> written to your niche</li>
+          <li><strong>Voiceover</strong> + word-synced captions</li>
+          <li><strong>1080&times;1920 MP4s</strong>, loudness-normalised, ready to post</li>
+        </ul>
+      </div>
+      <div class="price">
+        <div class="tag">SYSTEM</div>
+        <h3>A pipeline you keep</h3>
+        <ul>
+          <li><strong>Render + assembly tooling</strong> for your machine</li>
+          <li><strong>Posting checklist</strong> and best-time schedule</li>
+          <li><strong>30 days</strong> of support and tweaks</li>
+          <li><strong>Hook & Retention Kit</strong> (30 formulas + QA checklist)</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section id="pricing">
+    <h2>Packages</h2>
+    <p class="lead">Start with three free samples. Pay only if they're usable.</p>
+    <div class="grid">
+      <div class="price">
+        <div class="amount">$350</div>
+        <div class="per">Starter &mdash; setup</div>
+        <ul>
+          <li>Niche + strategy setup</li>
+          <li>First week of finished videos</li>
+          <li>Posting checklist</li>
+        </ul>
+      </div>
+      <div class="price featured">
+        <div class="amount">$500</div>
+        <div class="per">Standard &mdash; 30 days (most common)</div>
+        <ul>
+          <li>Everything in Starter</li>
+          <li>Full <strong>30 days</strong> of content</li>
+          <li>Render pipeline included</li>
+          <li>30-day support</li>
+        </ul>
+      </div>
+      <div class="price">
+        <div class="amount">$150</div>
+        <div class="per">Retainer &mdash; per month</div>
+        <ul>
+          <li>20 finished videos per week</li>
+          <li>Format tweaks from your analytics</li>
+          <li>Priority turnaround</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="faq">
+    <h2>Straight answers</h2>
+    <details open>
+      <summary>Will it look AI-generated?</summary>
+      <p>Watch the three samples above. The visuals are drawn, not filmed, so they read as
+       designed rather than synthetic. If a format doesn't fit your niche, we change it.</p>
+    </details>
+    <details>
+      <summary>Will this get my account banned?</summary>
+      <p>Everything is original: original scripts, original visuals, no reposted clips and
+         no copyrighted footage. That is exactly what gets accounts throttled or struck
+         elsewhere, and it's why the engine is built the way it is.</p>
+    </details>
+    <details>
+      <summary>Can you guarantee views?</summary>
+      <p>No, and anyone who promises that is lying. What is guaranteed is output: finished,
+         captioned, on-format videos, delivered on schedule, in volume. Views depend on
+         niche, hook testing and time.</p>
+    </details>
+    <details>
+      <summary>Why not just use an AI chatbot?</summary>
+      <p>Writing a script is the easy 10%. The hard part is voiceover, caption timing,
+         rendering, loudness normalisation and a posting workflow that runs every day.
+         That is the part you are buying.</p>
+    </details>
+  </section>
+
+  <section>
+    <h2>Start today</h2>
+    <p class="lead">Buy the starter kit on Gumroad (samples + breakdown + templates), then reply to your receipt email to book a package above. Kit buyers get credited toward Starter/Standard setup.</p>
+    <p><a class="btn btn-primary" href="https://mboowaalizaid.gumroad.com/l/faceless-video-system" target="_blank" rel="noopener">Get the Faceless Video System kit — $49</a>
+       <a class="btn btn-ghost" href="https://mboowaalizaid.gumroad.com/" target="_blank" rel="noopener">All products on Gumroad</a></p>
+  </section>
+
+  <footer>
+    <div class="kicker">FACELESS VIDEO SYSTEM</div>
+    <p class="note">All samples on this page are original works produced by the pipeline.
+       No third-party footage, no reposts. By Maf6 (Mboowa Alizaid), Uganda.</p>
+  </footer>
+
+</div>
+</body>
+</html>
+
